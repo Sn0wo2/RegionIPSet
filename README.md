@@ -1,6 +1,6 @@
 # APNIC IP
 
-Generate at: 2026-12-04 07:17:12 (UTC+8)
+Generate at: 2026-12-04 20:31:01 (UTC+8)
 
 | Country/Region | IPv4 | IPv6 | Total |
 |----------------|------|------|-------|
